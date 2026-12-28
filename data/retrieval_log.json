@@ -1,0 +1,8 @@
+{
+  "retrieval_date": "2026-12-25",
+  "database": "NCBI Nucleotide (nuccore)",
+  "query": "Tospoviridae[Organism]",
+  "esearch_count": 10202,
+  "records_parsed": 10202,
+  "method": "E-utilities esearch (usehistory) + efetch GenBank flatfile, batches of 200"
+}

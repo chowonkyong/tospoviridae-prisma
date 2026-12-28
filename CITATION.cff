@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "A segment-aware PRISMA audit of public Tospoviridae sequence records"
+authors:
+  - family-names: Choi
+    given-names: Hoseong
+  - family-names: Lee
+    given-names: Bong Choon
+  - family-names: Cho
+    given-names: Won Kyong
+version: 1.0.0
+date-released: 2026-12-29
+license: CC-BY-4.0

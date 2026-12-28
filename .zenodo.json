@@ -1,0 +1,25 @@
+{
+  "title": "A segment-aware PRISMA audit of public Tospoviridae sequence records",
+  "upload_type": "dataset",
+  "description": "PRISMA-guided cleaning and metadata check of 9,630 included Tospoviridae sequence records from NCBI Nucleotide, retrieved 25 December 2026.",
+  "creators": [
+    {
+      "name": "Choi, Hoseong"
+    },
+    {
+      "name": "Lee, Bong Choon"
+    },
+    {
+      "name": "Cho, Won Kyong"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "PRISMA",
+    "GenBank",
+    "metadata quality",
+    "tospoviridae"
+  ]
+}

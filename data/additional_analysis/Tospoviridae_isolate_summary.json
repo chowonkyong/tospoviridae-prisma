@@ -1,0 +1,12 @@
+{
+  "isolate_groups_all": 5197,
+  "isolate_groups_le6_records": 5171,
+  "groups_1_segment": 3788,
+  "groups_2_segments": 314,
+  "groups_3_segments": 1069,
+  "pct_groups_complete_3seg": 20.672983948946044,
+  "multi_segment_groups": 1383,
+  "multi_country_discordant": 17,
+  "multi_host_discordant": 33,
+  "multi_year_discordant": 60
+}
