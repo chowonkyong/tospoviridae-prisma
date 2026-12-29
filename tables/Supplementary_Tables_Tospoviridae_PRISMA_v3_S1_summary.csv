@@ -1,0 +1,68 @@
+metric,value
+retrieval_date,2026-12-25
+query,Tospoviridae[Organism]
+flow,"{""retrieved"": 10202, ""duplicate"": 0, ""length_lt_200"": 203, ""patent"": 369, ""synthetic_vector"": 0, ""non_tospoviridae"": 0, ""included"": 9630}"
+included_n,9630
+species_n_ictv,36
+species_n_all_groups,54
+tentative_n,60
+tswv_n,5711
+tswv_pct,59.3
+segment_counts,"{""S"": 5604, ""M"": 2194, ""L"": 1444, ""unassigned"": 388}"
+segment_source,"{""gene or product annotation"": 4872, ""segment qualifier"": 4348, ""unassigned"": 388, ""definition title"": 15, ""length only (>=7000 nt)"": 7}"
+segment_conflicts,8
+complete_by_segment,"{""L"": {""n"": 1444, ""complete_like"": 578, ""complete_like_pct"": 40.03, ""title_complete"": 373, ""median_length"": 999, ""length_min"": 201, ""length_max"": 9179}, ""M"": {""n"": 2194, ""complete_like"": 696, ""complete_like_pct"": 31.72, ""title_complete"": 532, ""median_length"": 909, ""length_min"": 239, ""length_max"": 8906}, ""S"": {""n"": 5604, ""complete_like"": 739, ""complete_like_pct"": 13.19, ""title_complete"": 560, ""median_length"": 777, ""length_min"": 205, ""length_max"": 3944}, ""unassigned"": {""n"": 388, ""complete_like"": 0, ""complete_like_pct"": 0.0, ""title_complete"": 20, ""median_length"": 730, ""length_min"": 201, ""length_max"": 4972}}"
+complete_like_total,2013
+title_complete_total,1485
+partial_title_total,3862
+unverified_n,220
+mag_n,53
+proviral_flag_n,108
+environmental_flag_n,47
+tswv_by_segment,"{""S"": 3239, ""M"": 1460, ""L"": 872, ""unassigned"": 140}"
+tswv_complete_by_segment,"{""L"": 236, ""M"": 318, ""S"": 328}"
+host_class,"{""plant"": 7480, ""missing"": 1869, ""plant (common name only)"": 224, ""thrips vector"": 57}"
+host_missing_n,1869
+host_unique_raw,814
+top_host_genera_plant,"{""Arachis"": 1448, ""Solanum"": 1405, ""Capsicum"": 1163, ""Nicotiana"": 632, ""Lactuca"": 351, ""Allium"": 312, ""Glycine"": 254, ""Hymenocallis"": 248, ""Citrullus"": 132, ""Cucumis"": 121, ""Chrysanthemum"": 87, ""Vigna"": 83, ""Lycopersicon"": 48, ""Gerbera"": 35, ""Ocimum"": 33, ""Iris"": 32, ""Hoya"": 30, ""Physalis"": 29, ""Impatiens"": 27, ""Eustoma"": 27}"
+thrips_hosts,"{""Frankliniella fusca"": 15, ""Thrips tabaci"": 12, ""Neohydatothrips variabilis"": 11, ""thrips"": 6, ""Thrips"": 3, ""Thrips palmi"": 3, ""Frankliniella schultzei"": 2, ""Thrips tabaci; adult"": 2, ""Thrips parvispinus"": 1, ""Frankliniella zucchini"": 1, ""Scirtothrips dorsalis"": 1}"
+thrips_by_species,"{""Orthotospovirus tomatomaculae"": 19, ""Orthotospovirus iridimaculaflavi"": 14, ""Orthotospovirus glycininecrovenae"": 8, ""Orthotospovirus arachinecrosis"": 7, ""Soybean thrips-associated tospovirus 1"": 4, ""Orthotospovirus citrullonecrosis"": 1, ""Orthotospovirus impatiensnecromaculae"": 1, ""Orthotospovirus arachianuli"": 1, ""Orthotospovirus cucurbichlorosis"": 1, ""Orthotospovirus capsiciflavi"": 1}"
+sample_country_top,"{""United States"": 2744, ""India"": 1079, ""China"": 946, ""Spain"": 815, ""South Korea"": 356, ""Turkey"": 265, ""Brazil"": 258, ""Australia"": 246, ""Serbia"": 234, ""Italy"": 203, ""Japan"": 139, ""Costa Rica"": 116, ""Thailand"": 109, ""Iran"": 107, ""France"": 97, ""South Africa"": 86, ""New Zealand"": 79, ""Slovenia"": 73, ""Mexico"": 69, ""Argentina"": 69, ""Germany"": 64, ""Taiwan"": 60, ""Croatia"": 53, ""Kenya"": 49, ""Colombia"": 48}"
+sample_country_n,76
+sample_country_missing,757
+submitter_country_top,"{""United States"": 3383, ""India"": 1085, ""China"": 956, ""France"": 918, ""South Korea"": 363, ""Australia"": 282, ""Brazil"": 261, ""Turkey"": 255, ""Serbia"": 228, ""Italy"": 198, ""Japan"": 164, ""Germany"": 160, ""Netherlands"": 121, ""Costa Rica"": 116, ""South Africa"": 107, ""Iran"": 99, ""Taiwan"": 97, ""Argentina"": 83, ""New Zealand"": 80, ""Thailand"": 76, ""Slovenia"": 75, ""Montenegro"": 54, ""Croatia"": 50, ""Mexico"": 43, ""Spain"": 37}"
+submitter_country_missing,17
+both_country_n,8871
+mismatch_n,1350
+mismatch_pct,15.22
+mismatch_top_pairs,"[{""sample"": ""Spain"", ""submitter"": ""France"", ""n"": 768}, {""sample"": ""Zimbabwe"", ""submitter"": ""South Africa"", ""n"": 41}, {""sample"": ""Italy"", ""submitter"": ""France"", ""n"": 36}, {""sample"": ""Dominican Republic"", ""submitter"": ""Brazil"", ""n"": 23}, {""sample"": ""Kenya"", ""submitter"": ""Australia"", ""n"": 23}, {""sample"": ""Brazil"", ""submitter"": ""United States"", ""n"": 22}, {""sample"": ""Cambodia"", ""submitter"": ""Taiwan"", ""n"": 22}, {""sample"": ""Kenya"", ""submitter"": ""Netherlands"", ""n"": 18}, {""sample"": ""Mexico"", ""submitter"": ""United States"", ""n"": 17}, {""sample"": ""Italy"", ""submitter"": ""Montenegro"", ""n"": 17}, {""sample"": ""Thailand"", ""submitter"": ""Netherlands"", ""n"": 17}, {""sample"": ""Bulgaria"", ""submitter"": ""Germany"", ""n"": 16}, {""sample"": ""United States"", ""submitter"": ""France"", ""n"": 12}, {""sample"": ""Brazil"", ""submitter"": ""Germany"", ""n"": 12}, {""sample"": ""Iran"", ""submitter"": ""Netherlands"", ""n"": 11}]"
+mismatch_excluding_spain_france,"{""n"": 582, ""denominator"": 8103, ""pct"": 7.18}"
+collection_year_missing,1386
+collection_year_min,1988
+collection_year_max,2026
+submission_year_missing,12
+submission_year_min,1991
+submission_year_max,2026
+collection_by_year,"{""1988"": 6, ""1989"": 8, ""1990"": 12, ""1991"": 21, ""1992"": 14, ""1993"": 11, ""1994"": 2, ""1995"": 16, ""1996"": 8, ""1997"": 42, ""1998"": 2, ""1999"": 8, ""2000"": 10, ""2001"": 32, ""2002"": 537, ""2003"": 30, ""2004"": 19, ""2005"": 105, ""2006"": 264, ""2007"": 995, ""2008"": 267, ""2009"": 151, ""2010"": 243, ""2011"": 199, ""2012"": 187, ""2013"": 331, ""2014"": 416, ""2015"": 391, ""2016"": 361, ""2017"": 306, ""2018"": 289, ""2019"": 376, ""2020"": 318, ""2021"": 415, ""2022"": 651, ""2023"": 683, ""2024"": 291, ""2025"": 181, ""2026"": 46}"
+submission_by_year,"{""1991"": 2, ""1992"": 2, ""1993"": 1, ""1994"": 3, ""1995"": 8, ""1996"": 18, ""1997"": 8, ""1998"": 17, ""1999"": 21, ""2000"": 22, ""2001"": 17, ""2002"": 52, ""2003"": 41, ""2004"": 94, ""2005"": 66, ""2006"": 612, ""2007"": 83, ""2008"": 696, ""2009"": 131, ""2010"": 1194, ""2011"": 192, ""2012"": 188, ""2013"": 295, ""2014"": 232, ""2015"": 270, ""2016"": 259, ""2017"": 320, ""2018"": 341, ""2019"": 447, ""2020"": 234, ""2021"": 860, ""2022"": 276, ""2023"": 749, ""2024"": 851, ""2025"": 711, ""2026"": 305}"
+metadata_completeness,"{""host"": {""present"": 7761, ""pct"": 80.59}, ""sample_country"": {""present"": 8873, ""pct"": 92.14}, ""collection_date"": {""present"": 8244, ""pct"": 85.61}, ""submitter_country"": {""present"": 9613, ""pct"": 99.82}, ""segment_qualifier"": {""present"": 4352, ""pct"": 45.19}, ""isolate"": {""present"": 9377, ""pct"": 97.37}}"
+korea,"{""n"": 356, ""pct_of_included"": 3.7, ""by_species"": {""Orthotospovirus tomatomaculae"": 337, ""Orthotospovirus impatiensnecromaculae"": 14, ""Orthotospovirus chrysanthinecrocaulis"": 5}, ""by_segment"": {""S"": 173, ""M"": 94, ""L"": 78, ""unassigned"": 11}, ""complete_like_by_segment"": {""L"": 69, ""M"": 68, ""S"": 69}, ""top_hosts_raw"": {""Capsicum annuum"": 85, ""pepper"": 66, ""hot pepper"": 17, ""tomato"": 13, ""tobacco"": 9, ""Lycium chinense"": 6, ""Stellaria media"": 6, ""Stellaria aquatica"": 6, ""Iris domestica"": 6, ""Gerbera hybrida"": 6, ""peanut"": 6, ""Peperomia obtusifolia"": 6, ""Eustoma grandiflorum"": 6, ""Solanum lycopersicum"": 6, ""Hoya sp."": 5}, ""top_host_genera"": {""Capsicum"": 178, ""Solanum"": 21, ""Gerbera"": 15, ""Stellaria"": 12, ""Nicotiana"": 10, ""Chrysanthemum"": 9, ""Arachis"": 8, ""Arctium"": 7, ""Lactuca"": 7, ""Lycium"": 6, ""Eustoma"": 6, ""Peperomia"": 6, ""Lobelia"": 6, ""Iris"": 6, ""Hoya"": 5}, ""host_class"": {""plant"": 348, ""plant (common name only)"": 8}, ""collection_by_year"": {""2001"": 8, ""2008"": 3, ""2009"": 25, ""2010"": 27, ""2011"": 3, ""2013"": 4, ""2014"": 3, ""2015"": 1, ""2016"": 52, ""2017"": 6, ""2018"": 16, ""2019"": 15, ""2020"": 32, ""2021"": 47, ""2022"": 22, ""2023"": 8, ""2024"": 19, ""2025"": 17}, ""collection_year_missing"": 48, ""submitter_countries"": {""South Korea"": 356}, ""both_known_n"": 356, ""submitter_missing_n"": 0, ""mismatch_n"": 0}"
+length_overall,"{""median"": 828, ""q1"": 762, ""q3"": 1404, ""min"": 201, ""max"": 9179, ""lt_1000_n"": 6784, ""lt_1000_pct"": 70.45}"
+tripartite_name_groups,436
+tripartite_name_groups_korea,60
+tswv_complete_like_pct,15.44
+non_tswv_complete_like_pct,28.86
+submission_lag_years,"{""median"": 2.0, ""q1"": 1.0, ""q3"": 4.0, ""over_10_years_n"": 239}"
+hippeflavi_deposited,"{""Hippeastrum chlorotic spot virus"": 69, ""Orthotospovirus hippeflavi"": 3}"
+hippeflavi_n,72
+patent_check,"{""retrieved_patent_rule_n"": 545, ""retrieved_pat_division_n"": 545, ""excluded_at_length_step_n"": 176, ""excluded_at_patent_step_n"": 369, ""included_pat_division_n"": 0, ""included_patent_definition_n"": 0, ""included_patent_office_definition_n"": 0}"
+country_denominator,"{""both_known_n"": 8871, ""sample_only_n"": 2, ""submitter_only_n"": 742, ""neither_n"": 15, ""reference_mention_sensitivity"": ""not performed""}"
+v3_mismatch_all,1350/8871 = 15.22% (Wilson 95% CI 14.49 to 15.98%)
+v3_mismatch_excluding_spain_france_batch,582/8103 = 7.18% (Wilson 95% CI 6.64 to 7.77%)
+v3_refseq_records,82
+v3_refseq_with_candidate_counterpart,78
+v3_refseq_with_exact_isolate_counterpart,60
+v3_mismatch_excluding_refseq,1324/8806 = 15.04% (Wilson 95% CI 14.3 to 15.8%)
+v3_korea_2001_collection_records,8
+v3_tentative_S_with_N_annotation,22/23
+v3_tentative_N_identity,not computed: sequence bases not retained
