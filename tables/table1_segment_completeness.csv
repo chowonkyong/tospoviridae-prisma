@@ -1,0 +1,5 @@
+segment,n,pct_of_included,complete_like_n,complete_like_pct_within_segment,title_complete_n,median_length_nt,min_length_nt,max_length_nt
+L,1444,14.99,578,40.03,373,999,201,9179
+M,2194,22.78,696,31.72,532,909,239,8906
+S,5604,58.19,739,13.19,560,777,205,3944
+unassigned,388,4.03,0,0.0,20,730,201,4972

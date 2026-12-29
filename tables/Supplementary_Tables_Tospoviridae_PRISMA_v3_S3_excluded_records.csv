@@ -1,0 +1,573 @@
+accession,version,organism_deposited,length,definition,division,exclusion_reason
+PZ715997,PZ715997.1,Iris yellow spot virus,129,"Iris yellow spot virus isolate IND25-IYSV nucleocapsid gene, partial cds.",VRL,length < 200 nt
+PZ715996,PZ715996.1,Iris yellow spot virus,129,"Iris yellow spot virus isolate IND23-IYSV nucleocapsid gene, partial cds.",VRL,length < 200 nt
+PZ715995,PZ715995.1,Iris yellow spot virus,135,"Iris yellow spot virus isolate IND18-IYSV nucleocapsid gene, partial cds.",VRL,length < 200 nt
+PI375918,PI375918.1,Orthotospovirus tomatomaculae,909,JP 2024514696-A/8: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375917,PI375917.1,Orthotospovirus tomatomaculae,1404,JP 2024514696-A/7: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375916,PI375916.1,Orthotospovirus tomatomaculae,3408,JP 2024514696-A/6: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375914,PI375914.1,Orthotospovirus tomatomaculae,8640,JP 2024514696-A/4: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375913,PI375913.1,Orthotospovirus tomatomaculae,8913,JP 2024514696-A/3: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375912,PI375912.1,Orthotospovirus tomatomaculae,4770,JP 2024514696-A/2: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PI375911,PI375911.1,Orthotospovirus tomatomaculae,2967,JP 2024514696-A/1: NEGATIVE-STRAND RNA VIRAL VECTOR AND PLANT GENOME EDITING METHOD WITHOUT TRANSFORMATION.,PAT,patent record
+PD304899,PD304899.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/24: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304898,PD304898.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/23: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304897,PD304897.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/22: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304880,PD304880.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/5: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304879,PD304879.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/4: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304878,PD304878.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/3: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304877,PD304877.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/2: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PD304876,PD304876.1,Orthotospovirus tomatomaculae,21,JP 2022522823-A/1: Suppression of target gene expression through genome editing of native miRNAs.,PAT,length < 200 nt
+PV052236,PV052236.1,Orthotospovirus arachianuli,175,"UNVERIFIED: Orthotospovirus arachianuli isolate GRSV DR_BR5 N protein-like gene, partial sequence.",VRL,length < 200 nt
+PQ151798,PQ151798.1,Impatiens necrotic spot virus,195,"Impatiens necrotic spot virus isolate QROMM nonstructural protein (NSs) gene, partial cds.",VRL,length < 200 nt
+PE254853,PE254853.1,Orthotospovirus tomatomaculae,164,KR 1020230068073-A/4: A RPA exo probe kit for detecting tomato spotted wilt virus and use thereof.,PAT,length < 200 nt
+PE250936,PE250936.1,Orthotospovirus tomatomaculae,1380,KR 1020230032679-A/3: Potato virus X-based recombinant plant expression vector containing heterologous viral suppressor of RNA silencing and uses thereof.,PAT,patent record
+OQ924132,OQ924132.1,Orthotospovirus iridimaculaflavi,178,"Orthotospovirus iridimaculaflavi isolate IYSOV-BS nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+LQ025157,LQ025157.1,Orthotospovirus tomatomaculae,50,Sequence 9 from Patent EP2982763.,PAT,length < 200 nt
+JE835974,JE835974.1,Orthotospovirus tomatomaculae,109,Sequence 482 from Patent EP2909322.,PAT,length < 200 nt
+JE835973,JE835973.1,Orthotospovirus tomatomaculae,100,Sequence 481 from Patent EP2909322.,PAT,length < 200 nt
+JE835972,JE835972.1,Orthotospovirus tomatomaculae,104,Sequence 480 from Patent EP2909322.,PAT,length < 200 nt
+JE835971,JE835971.1,Orthotospovirus tomatomaculae,99,Sequence 479 from Patent EP2909322.,PAT,length < 200 nt
+JE835970,JE835970.1,Orthotospovirus tomatomaculae,102,Sequence 478 from Patent EP2909322.,PAT,length < 200 nt
+JE835969,JE835969.1,Orthotospovirus tomatomaculae,103,Sequence 477 from Patent EP2909322.,PAT,length < 200 nt
+JE835968,JE835968.1,Orthotospovirus tomatomaculae,97,Sequence 476 from Patent EP2909322.,PAT,length < 200 nt
+JE835967,JE835967.1,Orthotospovirus tomatomaculae,98,Sequence 475 from Patent EP2909322.,PAT,length < 200 nt
+JE835966,JE835966.1,Orthotospovirus tomatomaculae,104,Sequence 474 from Patent EP2909322.,PAT,length < 200 nt
+JE835965,JE835965.1,Orthotospovirus tomatomaculae,103,Sequence 473 from Patent EP2909322.,PAT,length < 200 nt
+JE835964,JE835964.1,Orthotospovirus tomatomaculae,101,Sequence 472 from Patent EP2909322.,PAT,length < 200 nt
+JE835963,JE835963.1,Orthotospovirus tomatomaculae,96,Sequence 471 from Patent EP2909322.,PAT,length < 200 nt
+JE835962,JE835962.1,Orthotospovirus tomatomaculae,100,Sequence 470 from Patent EP2909322.,PAT,length < 200 nt
+JE835961,JE835961.1,Orthotospovirus tomatomaculae,98,Sequence 469 from Patent EP2909322.,PAT,length < 200 nt
+JE835960,JE835960.1,Orthotospovirus tomatomaculae,101,Sequence 468 from Patent EP2909322.,PAT,length < 200 nt
+JE835959,JE835959.1,Orthotospovirus tomatomaculae,101,Sequence 467 from Patent EP2909322.,PAT,length < 200 nt
+JE835958,JE835958.1,Orthotospovirus tomatomaculae,110,Sequence 466 from Patent EP2909322.,PAT,length < 200 nt
+JE835957,JE835957.1,Orthotospovirus tomatomaculae,99,Sequence 465 from Patent EP2909322.,PAT,length < 200 nt
+JE835956,JE835956.1,Orthotospovirus tomatomaculae,98,Sequence 464 from Patent EP2909322.,PAT,length < 200 nt
+JE835955,JE835955.1,Orthotospovirus tomatomaculae,102,Sequence 463 from Patent EP2909322.,PAT,length < 200 nt
+JE835954,JE835954.1,Orthotospovirus tomatomaculae,97,Sequence 462 from Patent EP2909322.,PAT,length < 200 nt
+JE835953,JE835953.1,Orthotospovirus tomatomaculae,100,Sequence 461 from Patent EP2909322.,PAT,length < 200 nt
+JE835952,JE835952.1,Orthotospovirus tomatomaculae,102,Sequence 460 from Patent EP2909322.,PAT,length < 200 nt
+JE835951,JE835951.1,Orthotospovirus tomatomaculae,100,Sequence 459 from Patent EP2909322.,PAT,length < 200 nt
+JE835950,JE835950.1,Orthotospovirus tomatomaculae,101,Sequence 458 from Patent EP2909322.,PAT,length < 200 nt
+JE835949,JE835949.1,Orthotospovirus tomatomaculae,104,Sequence 457 from Patent EP2909322.,PAT,length < 200 nt
+JE835948,JE835948.1,Orthotospovirus tomatomaculae,98,Sequence 456 from Patent EP2909322.,PAT,length < 200 nt
+JE835947,JE835947.1,Orthotospovirus tomatomaculae,102,Sequence 455 from Patent EP2909322.,PAT,length < 200 nt
+JE835946,JE835946.1,Orthotospovirus tomatomaculae,109,Sequence 454 from Patent EP2909322.,PAT,length < 200 nt
+JE835945,JE835945.1,Orthotospovirus tomatomaculae,102,Sequence 453 from Patent EP2909322.,PAT,length < 200 nt
+JE835944,JE835944.1,Orthotospovirus tomatomaculae,101,Sequence 452 from Patent EP2909322.,PAT,length < 200 nt
+JE835943,JE835943.1,Orthotospovirus tomatomaculae,102,Sequence 451 from Patent EP2909322.,PAT,length < 200 nt
+JE835942,JE835942.1,Orthotospovirus tomatomaculae,100,Sequence 450 from Patent EP2909322.,PAT,length < 200 nt
+JE835941,JE835941.1,Orthotospovirus tomatomaculae,100,Sequence 449 from Patent EP2909322.,PAT,length < 200 nt
+JE835940,JE835940.1,Orthotospovirus tomatomaculae,100,Sequence 448 from Patent EP2909322.,PAT,length < 200 nt
+JE835578,JE835578.1,Orthotospovirus tomatomaculae,23,Sequence 86 from Patent EP2909322.,PAT,length < 200 nt
+JE835577,JE835577.1,Orthotospovirus tomatomaculae,23,Sequence 85 from Patent EP2909322.,PAT,length < 200 nt
+JE835576,JE835576.1,Orthotospovirus tomatomaculae,23,Sequence 84 from Patent EP2909322.,PAT,length < 200 nt
+JE835575,JE835575.1,Orthotospovirus tomatomaculae,100,Sequence 83 from Patent EP2909322.,PAT,length < 200 nt
+JE835570,JE835570.1,Orthotospovirus tomatomaculae,23,Sequence 78 from Patent EP2909322.,PAT,length < 200 nt
+JE835569,JE835569.1,Orthotospovirus tomatomaculae,23,Sequence 77 from Patent EP2909322.,PAT,length < 200 nt
+JE835568,JE835568.1,Orthotospovirus tomatomaculae,23,Sequence 76 from Patent EP2909322.,PAT,length < 200 nt
+JE835567,JE835567.1,Orthotospovirus tomatomaculae,23,Sequence 75 from Patent EP2909322.,PAT,length < 200 nt
+JE835566,JE835566.1,Orthotospovirus tomatomaculae,100,Sequence 74 from Patent EP2909322.,PAT,length < 200 nt
+JE835565,JE835565.1,Orthotospovirus tomatomaculae,23,Sequence 73 from Patent EP2909322.,PAT,length < 200 nt
+JE835564,JE835564.1,Orthotospovirus tomatomaculae,23,Sequence 72 from Patent EP2909322.,PAT,length < 200 nt
+JE835563,JE835563.1,Orthotospovirus tomatomaculae,23,Sequence 71 from Patent EP2909322.,PAT,length < 200 nt
+JE835562,JE835562.1,Orthotospovirus tomatomaculae,150,Sequence 70 from Patent EP2909322.,PAT,length < 200 nt
+JE835547,JE835547.1,Orthotospovirus tomatomaculae,25,Sequence 55 from Patent EP2909322.,PAT,length < 200 nt
+JE835546,JE835546.1,Orthotospovirus tomatomaculae,25,Sequence 54 from Patent EP2909322.,PAT,length < 200 nt
+JE835545,JE835545.1,Orthotospovirus tomatomaculae,23,Sequence 53 from Patent EP2909322.,PAT,length < 200 nt
+JE835544,JE835544.1,Orthotospovirus tomatomaculae,100,Sequence 52 from Patent EP2909322.,PAT,length < 200 nt
+JE835533,JE835533.1,Orthotospovirus tomatomaculae,8628,Sequence 41 from Patent EP2909322.,PAT,patent record
+JE835529,JE835529.1,Orthotospovirus tomatomaculae,768,Sequence 37 from Patent EP2909322.,PAT,patent record
+JE835528,JE835528.1,Orthotospovirus tomatomaculae,1404,Sequence 36 from Patent EP2909322.,PAT,patent record
+JE835527,JE835527.1,Orthotospovirus tomatomaculae,494,Sequence 35 from Patent EP2909322.,PAT,patent record
+JE835526,JE835526.1,Orthotospovirus tomatomaculae,1404,Sequence 34 from Patent EP2909322.,PAT,patent record
+JE835523,JE835523.1,Orthotospovirus tomatomaculae,909,Sequence 31 from Patent EP2909322.,PAT,patent record
+JE835522,JE835522.1,Orthotospovirus tomatomaculae,553,Sequence 30 from Patent EP2909322.,PAT,patent record
+JE835519,JE835519.1,Orthotospovirus tomatomaculae,909,Sequence 27 from Patent EP2909322.,PAT,patent record
+JE835516,JE835516.1,Orthotospovirus tomatomaculae,467,Sequence 24 from Patent EP2909322.,PAT,patent record
+JE835515,JE835515.1,Orthotospovirus tomatomaculae,620,Sequence 23 from Patent EP2909322.,PAT,patent record
+JE835514,JE835514.1,Orthotospovirus tomatomaculae,610,Sequence 22 from Patent EP2909322.,PAT,patent record
+JE835513,JE835513.1,Orthotospovirus tomatomaculae,477,Sequence 21 from Patent EP2909322.,PAT,patent record
+JE835509,JE835509.1,Orthotospovirus tomatomaculae,777,Sequence 17 from Patent EP2909322.,PAT,patent record
+JE835508,JE835508.1,Orthotospovirus tomatomaculae,777,Sequence 16 from Patent EP2909322.,PAT,patent record
+JE835507,JE835507.1,Orthotospovirus tomatomaculae,757,Sequence 15 from Patent EP2909322.,PAT,patent record
+JE835496,JE835496.1,Orthotospovirus tomatomaculae,22,Sequence 4 from Patent EP2909322.,PAT,length < 200 nt
+JE835495,JE835495.1,Orthotospovirus tomatomaculae,22,Sequence 3 from Patent EP2909322.,PAT,length < 200 nt
+JC612028,JC612028.1,Orthotospovirus tomatomaculae,501,Sequence 190 from Patent WO2014106838.,PAT,patent record
+JC612027,JC612027.1,Orthotospovirus tomatomaculae,501,Sequence 189 from Patent WO2014106838.,PAT,patent record
+HI647533,HI647533.1,Orthotospovirus tomatomaculae,377,Sequence 420 from Patent WO2010123904.,PAT,patent record
+HI647532,HI647532.1,Orthotospovirus tomatomaculae,450,Sequence 419 from Patent WO2010123904.,PAT,patent record
+HI647475,HI647475.1,Orthotospovirus tomatomaculae,2965,Sequence 362 from Patent WO2010123904.,PAT,patent record
+HI647448,HI647448.1,Orthotospovirus tomatomaculae,2926,Sequence 335 from Patent WO2010123904.,PAT,patent record
+HI647447,HI647447.1,Orthotospovirus tomatomaculae,2926,Sequence 334 from Patent WO2010123904.,PAT,patent record
+HI647446,HI647446.1,Orthotospovirus tomatomaculae,2927,Sequence 333 from Patent WO2010123904.,PAT,patent record
+HI647445,HI647445.1,Orthotospovirus tomatomaculae,2930,Sequence 332 from Patent WO2010123904.,PAT,patent record
+HI647444,HI647444.1,Orthotospovirus tomatomaculae,2954,Sequence 331 from Patent WO2010123904.,PAT,patent record
+HI647443,HI647443.1,Orthotospovirus tomatomaculae,2961,Sequence 330 from Patent WO2010123904.,PAT,patent record
+HI647442,HI647442.1,Orthotospovirus tomatomaculae,2922,Sequence 329 from Patent WO2010123904.,PAT,patent record
+HI647441,HI647441.1,Orthotospovirus tomatomaculae,2922,Sequence 328 from Patent WO2010123904.,PAT,patent record
+HI647440,HI647440.1,Orthotospovirus tomatomaculae,2926,Sequence 327 from Patent WO2010123904.,PAT,patent record
+HI647439,HI647439.1,Orthotospovirus tomatomaculae,2927,Sequence 326 from Patent WO2010123904.,PAT,patent record
+HI647438,HI647438.1,Orthotospovirus tomatomaculae,2934,Sequence 325 from Patent WO2010123904.,PAT,patent record
+HI647437,HI647437.1,Orthotospovirus tomatomaculae,2927,Sequence 324 from Patent WO2010123904.,PAT,patent record
+HI647436,HI647436.1,Orthotospovirus tomatomaculae,2925,Sequence 323 from Patent WO2010123904.,PAT,patent record
+HI647435,HI647435.1,Orthotospovirus tomatomaculae,2927,Sequence 322 from Patent WO2010123904.,PAT,patent record
+HI647434,HI647434.1,Orthotospovirus tomatomaculae,2927,Sequence 321 from Patent WO2010123904.,PAT,patent record
+HI647433,HI647433.1,Orthotospovirus tomatomaculae,3016,Sequence 320 from Patent WO2010123904.,PAT,patent record
+HI647432,HI647432.1,Orthotospovirus tomatomaculae,3047,Sequence 319 from Patent WO2010123904.,PAT,patent record
+HI647431,HI647431.1,Orthotospovirus tomatomaculae,2923,Sequence 318 from Patent WO2010123904.,PAT,patent record
+HI647430,HI647430.1,Orthotospovirus tomatomaculae,2922,Sequence 317 from Patent WO2010123904.,PAT,patent record
+HI647429,HI647429.1,Orthotospovirus tomatomaculae,2954,Sequence 316 from Patent WO2010123904.,PAT,patent record
+HI647428,HI647428.1,Orthotospovirus tomatomaculae,3021,Sequence 315 from Patent WO2010123904.,PAT,patent record
+HI647427,HI647427.1,Orthotospovirus tomatomaculae,2959,Sequence 314 from Patent WO2010123904.,PAT,patent record
+HI647426,HI647426.1,Orthotospovirus tomatomaculae,2923,Sequence 313 from Patent WO2010123904.,PAT,patent record
+HI647425,HI647425.1,Orthotospovirus tomatomaculae,2927,Sequence 312 from Patent WO2010123904.,PAT,patent record
+HI647424,HI647424.1,Orthotospovirus tomatomaculae,2920,Sequence 311 from Patent WO2010123904.,PAT,patent record
+HI647423,HI647423.1,Orthotospovirus tomatomaculae,2921,Sequence 310 from Patent WO2010123904.,PAT,patent record
+HI647422,HI647422.1,Orthotospovirus tomatomaculae,2921,Sequence 309 from Patent WO2010123904.,PAT,patent record
+HI647421,HI647421.1,Orthotospovirus tomatomaculae,2921,Sequence 308 from Patent WO2010123904.,PAT,patent record
+HI647420,HI647420.1,Orthotospovirus tomatomaculae,2926,Sequence 307 from Patent WO2010123904.,PAT,patent record
+HI647419,HI647419.1,Orthotospovirus tomatomaculae,2927,Sequence 306 from Patent WO2010123904.,PAT,patent record
+HI647418,HI647418.1,Orthotospovirus tomatomaculae,3006,Sequence 305 from Patent WO2010123904.,PAT,patent record
+HI647417,HI647417.1,Orthotospovirus tomatomaculae,2948,Sequence 304 from Patent WO2010123904.,PAT,patent record
+HI647416,HI647416.1,Orthotospovirus tomatomaculae,3364,Sequence 303 from Patent WO2010123904.,PAT,patent record
+HI647415,HI647415.1,Orthotospovirus tomatomaculae,2958,Sequence 302 from Patent WO2010123904.,PAT,patent record
+HI647414,HI647414.1,Orthotospovirus tomatomaculae,2955,Sequence 301 from Patent WO2010123904.,PAT,patent record
+HI647413,HI647413.1,Orthotospovirus tomatomaculae,3017,Sequence 300 from Patent WO2010123904.,PAT,patent record
+HI647412,HI647412.1,Orthotospovirus tomatomaculae,2991,Sequence 299 from Patent WO2010123904.,PAT,patent record
+HI647411,HI647411.1,Orthotospovirus tomatomaculae,2999,Sequence 298 from Patent WO2010123904.,PAT,patent record
+HI647410,HI647410.1,Orthotospovirus tomatomaculae,2916,Sequence 297 from Patent WO2010123904.,PAT,patent record
+HI647409,HI647409.1,Orthotospovirus tomatomaculae,2916,Sequence 296 from Patent WO2010123904.,PAT,patent record
+HI647408,HI647408.1,Orthotospovirus tomatomaculae,4763,Sequence 295 from Patent WO2010123904.,PAT,patent record
+HI647407,HI647407.1,Orthotospovirus tomatomaculae,4774,Sequence 294 from Patent WO2010123904.,PAT,patent record
+HI647406,HI647406.1,Orthotospovirus tomatomaculae,4785,Sequence 293 from Patent WO2010123904.,PAT,patent record
+HI647405,HI647405.1,Orthotospovirus tomatomaculae,4782,Sequence 292 from Patent WO2010123904.,PAT,patent record
+HI647404,HI647404.1,Orthotospovirus tomatomaculae,4774,Sequence 291 from Patent WO2010123904.,PAT,patent record
+HI647403,HI647403.1,Orthotospovirus tomatomaculae,4774,Sequence 290 from Patent WO2010123904.,PAT,patent record
+HI647402,HI647402.1,Orthotospovirus tomatomaculae,4773,Sequence 289 from Patent WO2010123904.,PAT,patent record
+HI647401,HI647401.1,Orthotospovirus tomatomaculae,4787,Sequence 288 from Patent WO2010123904.,PAT,patent record
+HI647400,HI647400.1,Orthotospovirus tomatomaculae,4773,Sequence 287 from Patent WO2010123904.,PAT,patent record
+HI647399,HI647399.1,Orthotospovirus tomatomaculae,4827,Sequence 286 from Patent WO2010123904.,PAT,patent record
+HI647398,HI647398.1,Orthotospovirus tomatomaculae,4766,Sequence 285 from Patent WO2010123904.,PAT,patent record
+HI647397,HI647397.1,Orthotospovirus tomatomaculae,4764,Sequence 284 from Patent WO2010123904.,PAT,patent record
+HI647396,HI647396.1,Orthotospovirus tomatomaculae,4767,Sequence 283 from Patent WO2010123904.,PAT,patent record
+HI647395,HI647395.1,Orthotospovirus tomatomaculae,4767,Sequence 282 from Patent WO2010123904.,PAT,patent record
+HI647394,HI647394.1,Orthotospovirus tomatomaculae,4768,Sequence 281 from Patent WO2010123904.,PAT,patent record
+HI647393,HI647393.1,Orthotospovirus tomatomaculae,4769,Sequence 280 from Patent WO2010123904.,PAT,patent record
+HI647392,HI647392.1,Orthotospovirus tomatomaculae,4829,Sequence 279 from Patent WO2010123904.,PAT,patent record
+HI647391,HI647391.1,Orthotospovirus tomatomaculae,4768,Sequence 278 from Patent WO2010123904.,PAT,patent record
+HI647390,HI647390.1,Orthotospovirus tomatomaculae,4756,Sequence 277 from Patent WO2010123904.,PAT,patent record
+HI647389,HI647389.1,Orthotospovirus tomatomaculae,4821,Sequence 276 from Patent WO2010123904.,PAT,patent record
+HI647388,HI647388.1,Orthotospovirus tomatomaculae,4821,Sequence 275 from Patent WO2010123904.,PAT,patent record
+HI647387,HI647387.1,Orthotospovirus tomatomaculae,8640,Sequence 274 from Patent WO2010123904.,PAT,patent record
+HI647386,HI647386.1,Orthotospovirus tomatomaculae,8913,Sequence 273 from Patent WO2010123904.,PAT,patent record
+HI647385,HI647385.1,Orthotospovirus tomatomaculae,8917,Sequence 272 from Patent WO2010123904.,PAT,patent record
+HI647384,HI647384.1,Orthotospovirus tomatomaculae,8897,Sequence 271 from Patent WO2010123904.,PAT,patent record
+HI647383,HI647383.1,Orthotospovirus tomatomaculae,8897,Sequence 270 from Patent WO2010123904.,PAT,patent record
+HI647181,HI647181.1,Orthotospovirus tomatomaculae,31,Sequence 68 from Patent WO2010123904.,PAT,length < 200 nt
+HI647177,HI647177.1,Orthotospovirus tomatomaculae,31,Sequence 64 from Patent WO2010123904.,PAT,length < 200 nt
+HI647173,HI647173.1,Orthotospovirus tomatomaculae,31,Sequence 60 from Patent WO2010123904.,PAT,length < 200 nt
+HI647169,HI647169.1,Orthotospovirus tomatomaculae,31,Sequence 56 from Patent WO2010123904.,PAT,length < 200 nt
+HI647165,HI647165.1,Orthotospovirus tomatomaculae,31,Sequence 52 from Patent WO2010123904.,PAT,length < 200 nt
+HI647161,HI647161.1,Orthotospovirus tomatomaculae,31,Sequence 48 from Patent WO2010123904.,PAT,length < 200 nt
+HI647157,HI647157.1,Orthotospovirus tomatomaculae,31,Sequence 44 from Patent WO2010123904.,PAT,length < 200 nt
+A41827,A41827.1,Orthotospovirus tomatomaculae,2621,Sequence 8 from Patent WO9429464.,PAT,patent record
+OQ685944,OQ685944.1,Orthotospovirus tomatomaculae,136,"Orthotospovirus tomatomaculae isolate F10_TSWV nucleocapsid protein (N) gene, partial cds.",VRL,length < 200 nt
+OQ685943,OQ685943.1,Orthotospovirus tomatomaculae,136,"Orthotospovirus tomatomaculae isolate E11_TSWV nucleocapsid protein (N) gene, partial cds.",VRL,length < 200 nt
+OQ685942,OQ685942.1,Orthotospovirus impatiensnecromaculae,137,"Orthotospovirus impatiensnecromaculae isolate E11_INSV nonstructural protein (NSs) gene, partial cds.",VRL,length < 200 nt
+OQ685941,OQ685941.1,Orthotospovirus tomatomaculae,141,"Orthotospovirus tomatomaculae isolate D12_TSWV nucleocapsid protein (N) gene, partial cds.",VRL,length < 200 nt
+OQ685940,OQ685940.1,Orthotospovirus tomatomaculae,138,"Orthotospovirus tomatomaculae isolate A1_TSWV nucleocapsid protein (N) gene, partial cds.",VRL,length < 200 nt
+OP254293,OP254293.1,Orthotospovirus arachinecrosis,176,"Groundnut bud necrosis orthotospovirus nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+OK469365,OK469365.1,Orthotospovirus tomatomaculae,194,"Tomato spotted wilt orthotospovirus isolate TSWOV/6 RNA-dependent RNA polymerase (RdRp) gene, partial cds.",VRL,length < 200 nt
+OK469363,OK469363.1,Orthotospovirus tomatomaculae,154,"Tomato spotted wilt orthotospovirus isolate TSWOV/4 RNA-dependent RNA polymerase (RdRp) gene, partial cds.",VRL,length < 200 nt
+MH794570,MH794570.1,Iris yellow spot virus,180,"Iris yellow spot virus isolate IYSV_Et07 nonfunctional nucleocapsid protein gene, partial sequence.",VRL,length < 200 nt
+MH794569,MH794569.1,Iris yellow spot virus,179,"Iris yellow spot virus isolate IYSV_Et06 nonfunctional nucleocapsid protein gene, partial sequence.",VRL,length < 200 nt
+MH794568,MH794568.1,Iris yellow spot virus,178,"Iris yellow spot virus isolate IYSV_Et05 nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+MH794567,MH794567.1,Iris yellow spot virus,180,"Iris yellow spot virus isolate IYSV_Et04 nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+MH794566,MH794566.1,Iris yellow spot virus,176,"Iris yellow spot virus isolate IYSV_Et03 nonfunctional nucleocapsid protein gene, partial sequence.",VRL,length < 200 nt
+MH794565,MH794565.1,Iris yellow spot virus,180,"Iris yellow spot virus isolate IYSV_Et02 nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+MH794564,MH794564.1,Iris yellow spot virus,178,"Iris yellow spot virus isolate IYSV_Et01 nucleocapsid protein gene, partial cds.",VRL,length < 200 nt
+MG976801,MG976801.1,Orthotospovirus tomatomaculae,157,"Orthotospovirus tomatomaculae isolate HH10 RNA-dependent RNA polymerase gene, partial cds.",VRL,length < 200 nt
+MF109727,MF109727.1,Tomato chlorotic spot virus,112,"Tomato chlorotic spot virus isolate Miami-Dade glycoprotein precursor (GP) gene, partial cds.",VRL,length < 200 nt
+KY437077,KY437077.1,Orthotospovirus tomatomaculae,199,"Orthotospovirus tomatomaculae isolate TBV74 RNA polymerase gene, partial cds.",VRL,length < 200 nt
+KY437073,KY437073.1,Orthotospovirus tomatomaculae,194,"Orthotospovirus tomatomaculae isolate TBV60 RNA polymerase gene, partial cds.",VRL,length < 200 nt
+EU555189,EU555189.1,Iris yellow spot virus,183,"Iris yellow spot virus isolate Blenheim nucleoprotein (N) gene, partial cds.",VRL,length < 200 nt
+M64305,M64305.2,Orthotospovirus tomatomaculae,81,"Orthotospovirus tomatomaculae nonstructural protein 1 (NS-S) gene, partial cds.",VRL,length < 200 nt
+JE835595,JE835595.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,23,Sequence 103 from Patent EP2909322.,PAT,length < 200 nt
+JE835594,JE835594.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,23,Sequence 102 from Patent EP2909322.,PAT,length < 200 nt
+JE835593,JE835593.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,23,Sequence 101 from Patent EP2909322.,PAT,length < 200 nt
+JE835592,JE835592.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,23,Sequence 100 from Patent EP2909322.,PAT,length < 200 nt
+JE835591,JE835591.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,100,Sequence 99 from Patent EP2909322.,PAT,length < 200 nt
+JE835590,JE835590.1,Tomato chlorotic spot virus,23,Sequence 98 from Patent EP2909322.,PAT,length < 200 nt
+JE835589,JE835589.1,Tomato chlorotic spot virus,23,Sequence 97 from Patent EP2909322.,PAT,length < 200 nt
+JE835588,JE835588.1,Tomato chlorotic spot virus,23,Sequence 96 from Patent EP2909322.,PAT,length < 200 nt
+JE835587,JE835587.1,Tomato chlorotic spot virus,23,Sequence 95 from Patent EP2909322.,PAT,length < 200 nt
+JE835586,JE835586.1,Tomato chlorotic spot virus,23,Sequence 94 from Patent EP2909322.,PAT,length < 200 nt
+JE835585,JE835585.1,Tomato chlorotic spot virus,23,Sequence 93 from Patent EP2909322.,PAT,length < 200 nt
+JE835584,JE835584.1,Tomato chlorotic spot virus,23,Sequence 92 from Patent EP2909322.,PAT,length < 200 nt
+JE835583,JE835583.1,Tomato chlorotic spot virus,100,Sequence 91 from Patent EP2909322.,PAT,length < 200 nt
+JE835582,JE835582.1,Tomato chlorotic spot virus,23,Sequence 90 from Patent EP2909322.,PAT,length < 200 nt
+JE835581,JE835581.1,Tomato chlorotic spot virus,23,Sequence 89 from Patent EP2909322.,PAT,length < 200 nt
+JE835580,JE835580.1,Tomato chlorotic spot virus,23,Sequence 88 from Patent EP2909322.,PAT,length < 200 nt
+JE835579,JE835579.1,Tomato chlorotic spot virus,100,Sequence 87 from Patent EP2909322.,PAT,length < 200 nt
+JE835574,JE835574.1,Groundnut ringspot virus,23,Sequence 82 from Patent EP2909322.,PAT,length < 200 nt
+JE835573,JE835573.1,Groundnut ringspot virus,23,Sequence 81 from Patent EP2909322.,PAT,length < 200 nt
+JE835572,JE835572.1,Groundnut ringspot virus,23,Sequence 80 from Patent EP2909322.,PAT,length < 200 nt
+JE835571,JE835571.1,Groundnut ringspot virus,100,Sequence 79 from Patent EP2909322.,PAT,length < 200 nt
+JE835561,JE835561.1,Tomato chlorotic spot virus,25,Sequence 69 from Patent EP2909322.,PAT,length < 200 nt
+JE835560,JE835560.1,Tomato chlorotic spot virus,23,Sequence 68 from Patent EP2909322.,PAT,length < 200 nt
+JE835559,JE835559.1,Tomato chlorotic spot virus,23,Sequence 67 from Patent EP2909322.,PAT,length < 200 nt
+JE835558,JE835558.1,Tomato chlorotic spot virus,100,Sequence 66 from Patent EP2909322.,PAT,length < 200 nt
+JE835557,JE835557.1,Groundnut ringspot virus,23,Sequence 65 from Patent EP2909322.,PAT,length < 200 nt
+JE835556,JE835556.1,Groundnut ringspot virus,23,Sequence 64 from Patent EP2909322.,PAT,length < 200 nt
+JE835555,JE835555.1,Groundnut ringspot virus,23,Sequence 63 from Patent EP2909322.,PAT,length < 200 nt
+JE835554,JE835554.1,Groundnut ringspot virus,100,Sequence 62 from Patent EP2909322.,PAT,length < 200 nt
+JE835553,JE835553.1,Tomato chlorotic spot virus,23,Sequence 61 from Patent EP2909322.,PAT,length < 200 nt
+JE835552,JE835552.1,Tomato chlorotic spot virus,23,Sequence 60 from Patent EP2909322.,PAT,length < 200 nt
+JE835551,JE835551.1,Tomato chlorotic spot virus,23,Sequence 59 from Patent EP2909322.,PAT,length < 200 nt
+JE835550,JE835550.1,Tomato chlorotic spot virus,23,Sequence 58 from Patent EP2909322.,PAT,length < 200 nt
+JE835549,JE835549.1,Tomato chlorotic spot virus,23,Sequence 57 from Patent EP2909322.,PAT,length < 200 nt
+JE835548,JE835548.1,Tomato chlorotic spot virus,100,Sequence 56 from Patent EP2909322.,PAT,length < 200 nt
+JE835543,JE835543.1,Groundnut ringspot virus,23,Sequence 51 from Patent EP2909322.,PAT,length < 200 nt
+JE835542,JE835542.1,Groundnut ringspot virus,23,Sequence 50 from Patent EP2909322.,PAT,length < 200 nt
+JE835541,JE835541.1,Groundnut ringspot virus,23,Sequence 49 from Patent EP2909322.,PAT,length < 200 nt
+JE835540,JE835540.1,Groundnut ringspot virus,23,Sequence 48 from Patent EP2909322.,PAT,length < 200 nt
+JE835539,JE835539.1,Groundnut ringspot virus,101,Sequence 47 from Patent EP2909322.,PAT,length < 200 nt
+JE835538,JE835538.1,Tomato chlorotic spot virus,747,Sequence 46 from Patent EP2909322.,PAT,patent record
+JE835537,JE835537.1,Tomato chlorotic spot virus,1532,Sequence 45 from Patent EP2909322.,PAT,patent record
+JE835536,JE835536.1,Tomato chlorotic spot virus,1532,Sequence 44 from Patent EP2909322.,PAT,patent record
+JE835535,JE835535.1,Tomato chlorotic spot virus,8622,Sequence 43 from Patent EP2909322.,PAT,patent record
+JE835534,JE835534.1,Tomato chlorotic spot virus,599,Sequence 42 from Patent EP2909322.,PAT,patent record
+JE835532,JE835532.1,Groundnut ringspot virus,633,Sequence 40 from Patent EP2909322.,PAT,patent record
+JE835531,JE835531.1,Groundnut ringspot virus,599,Sequence 39 from Patent EP2909322.,PAT,patent record
+JE835530,JE835530.1,Groundnut ringspot virus,599,Sequence 38 from Patent EP2909322.,PAT,patent record
+JE835525,JE835525.1,Groundnut ringspot virus,1404,Sequence 33 from Patent EP2909322.,PAT,patent record
+JE835524,JE835524.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,1404,Sequence 32 from Patent EP2909322.,PAT,patent record
+JE835521,JE835521.1,Tomato chlorotic spot virus,765,Sequence 29 from Patent EP2909322.,PAT,patent record
+JE835520,JE835520.1,Tomato chlorotic spot virus,556,Sequence 28 from Patent EP2909322.,PAT,patent record
+JE835518,JE835518.1,Groundnut ringspot virus,556,Sequence 26 from Patent EP2909322.,PAT,patent record
+JE835517,JE835517.1,Groundnut ringspot virus,556,Sequence 25 from Patent EP2909322.,PAT,patent record
+JE835512,JE835512.1,Tomato chlorotic spot virus,777,Sequence 20 from Patent EP2909322.,PAT,patent record
+JE835511,JE835511.1,Tomato chlorotic spot virus,777,Sequence 19 from Patent EP2909322.,PAT,patent record
+JE835510,JE835510.1,Tomato chlorotic spot virus,704,Sequence 18 from Patent EP2909322.,PAT,patent record
+JE835506,JE835506.1,Groundnut ringspot and Tomato chlorotic spot virus reassortant,777,Sequence 14 from Patent EP2909322.,PAT,patent record
+JE835505,JE835505.1,Groundnut ringspot virus,569,Sequence 13 from Patent EP2909322.,PAT,patent record
+JE835494,JE835494.1,Impatiens necrotic spot virus,23,Sequence 2 from Patent EP2909322.,PAT,length < 200 nt
+JE835493,JE835493.1,Impatiens necrotic spot virus,23,Sequence 1 from Patent EP2909322.,PAT,length < 200 nt
+DI370363,DI370363.1,Groundnut bud necrosis virus,550,KR 1020140014374-A/433: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370359,DI370359.1,Groundnut bud necrosis virus,450,KR 1020140014374-A/429: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370355,DI370355.1,Capsicum chlorosis virus,500,KR 1020140014374-A/425: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370351,DI370351.1,Capsicum chlorosis virus,450,KR 1020140014374-A/421: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370263,DI370263.1,Orthotospovirus tomatomaculae,2934,KR 1020140014374-A/325: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370259,DI370259.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/321: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370255,DI370255.1,Orthotospovirus tomatomaculae,2922,KR 1020140014374-A/317: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370307,DI370307.1,Capsicum chlorosis virus,56,KR 1020140014374-A/377: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370275,DI370275.1,Groundnut bud necrosis virus,3057,KR 1020140014374-A/343: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370271,DI370271.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/333: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370267,DI370267.1,Orthotospovirus tomatomaculae,2922,KR 1020140014374-A/329: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370251,DI370251.1,Orthotospovirus tomatomaculae,2923,KR 1020140014374-A/313: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370247,DI370247.1,Orthotospovirus tomatomaculae,2921,KR 1020140014374-A/309: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370243,DI370243.1,Orthotospovirus tomatomaculae,3006,KR 1020140014374-A/305: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370239,DI370239.1,Orthotospovirus tomatomaculae,2955,KR 1020140014374-A/301: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370364,DI370364.1,Groundnut bud necrosis virus,500,KR 1020140014374-A/434: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370360,DI370360.1,Groundnut bud necrosis virus,431,KR 1020140014374-A/430: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370356,DI370356.1,Capsicum chlorosis virus,500,KR 1020140014374-A/426: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370352,DI370352.1,Capsicum chlorosis virus,428,KR 1020140014374-A/422: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370272,DI370272.1,Orthotospovirus tomatomaculae,2926,KR 1020140014374-A/334: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370268,DI370268.1,Orthotospovirus tomatomaculae,2961,KR 1020140014374-A/330: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370264,DI370264.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/326: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370260,DI370260.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/322: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370256,DI370256.1,Orthotospovirus tomatomaculae,2923,KR 1020140014374-A/318: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370308,DI370308.1,Capsicum chlorosis virus,66,KR 1020140014374-A/378: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370292,DI370292.1,Orthotospovirus tomatomaculae,2965,KR 1020140014374-A/362: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370276,DI370276.1,Capsicum chlorosis virus,4823,KR 1020140014374-A/346: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370252,DI370252.1,Orthotospovirus tomatomaculae,2959,KR 1020140014374-A/314: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370248,DI370248.1,Orthotospovirus tomatomaculae,2921,KR 1020140014374-A/310: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370244,DI370244.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/306: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370240,DI370240.1,Orthotospovirus tomatomaculae,2958,KR 1020140014374-A/302: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370236,DI370236.1,Orthotospovirus tomatomaculae,2999,KR 1020140014374-A/298: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370365,DI370365.1,Groundnut bud necrosis virus,500,KR 1020140014374-A/435: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370361,DI370361.1,Groundnut bud necrosis virus,500,KR 1020140014374-A/431: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370357,DI370357.1,Capsicum chlorosis virus,500,KR 1020140014374-A/427: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370353,DI370353.1,Capsicum chlorosis virus,550,KR 1020140014374-A/423: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370349,DI370349.1,Orthotospovirus tomatomaculae,450,KR 1020140014374-A/419: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370273,DI370273.1,Orthotospovirus tomatomaculae,2926,KR 1020140014374-A/335: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370269,DI370269.1,Orthotospovirus tomatomaculae,2954,KR 1020140014374-A/331: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370265,DI370265.1,Orthotospovirus tomatomaculae,2926,KR 1020140014374-A/327: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370261,DI370261.1,Orthotospovirus tomatomaculae,2925,KR 1020140014374-A/323: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370257,DI370257.1,Orthotospovirus tomatomaculae,3047,KR 1020140014374-A/319: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370277,DI370277.1,Capsicum chlorosis virus,3399,KR 1020140014374-A/347: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370253,DI370253.1,Orthotospovirus tomatomaculae,3021,KR 1020140014374-A/315: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370249,DI370249.1,Orthotospovirus tomatomaculae,2920,KR 1020140014374-A/311: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370245,DI370245.1,Orthotospovirus tomatomaculae,2926,KR 1020140014374-A/307: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370241,DI370241.1,Orthotospovirus tomatomaculae,3364,KR 1020140014374-A/303: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370237,DI370237.1,Orthotospovirus tomatomaculae,2991,KR 1020140014374-A/299: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370366,DI370366.1,Groundnut bud necrosis virus,500,KR 1020140014374-A/436: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370362,DI370362.1,Groundnut bud necrosis virus,550,KR 1020140014374-A/432: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370358,DI370358.1,Capsicum chlorosis virus,500,KR 1020140014374-A/428: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370354,DI370354.1,Capsicum chlorosis virus,500,KR 1020140014374-A/424: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370350,DI370350.1,Orthotospovirus tomatomaculae,377,KR 1020140014374-A/420: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370270,DI370270.1,Orthotospovirus tomatomaculae,2930,KR 1020140014374-A/332: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370266,DI370266.1,Orthotospovirus tomatomaculae,2922,KR 1020140014374-A/328: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370262,DI370262.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/324: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370258,DI370258.1,Orthotospovirus tomatomaculae,3016,KR 1020140014374-A/320: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370306,DI370306.1,Capsicum chlorosis virus,247,KR 1020140014374-A/376: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370278,DI370278.1,Capsicum chlorosis virus,3477,KR 1020140014374-A/348: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370274,DI370274.1,Groundnut bud necrosis virus,4815,KR 1020140014374-A/340: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370254,DI370254.1,Orthotospovirus tomatomaculae,2954,KR 1020140014374-A/316: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370250,DI370250.1,Orthotospovirus tomatomaculae,2927,KR 1020140014374-A/312: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370246,DI370246.1,Orthotospovirus tomatomaculae,2921,KR 1020140014374-A/308: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370242,DI370242.1,Orthotospovirus tomatomaculae,2948,KR 1020140014374-A/304: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370238,DI370238.1,Orthotospovirus tomatomaculae,3017,KR 1020140014374-A/300: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370232,DI370232.1,Orthotospovirus tomatomaculae,4782,KR 1020140014374-A/292: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370228,DI370228.1,Orthotospovirus tomatomaculae,4787,KR 1020140014374-A/288: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370224,DI370224.1,Orthotospovirus tomatomaculae,4764,KR 1020140014374-A/284: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370220,DI370220.1,Orthotospovirus tomatomaculae,4769,KR 1020140014374-A/280: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370216,DI370216.1,Orthotospovirus tomatomaculae,8640,KR 1020140014374-A/274: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370092,DI370092.1,Orthotospovirus tomatomaculae,31,KR 1020140014374-A/68: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370088,DI370088.1,Orthotospovirus tomatomaculae,31,KR 1020140014374-A/64: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370084,DI370084.1,Orthotospovirus tomatomaculae,31,KR 1020140014374-A/60: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370080,DI370080.1,Orthotospovirus tomatomaculae,31,KR 1020140014374-A/56: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370076,DI370076.1,Orthotospovirus tomatomaculae,31,KR 1020140014374-A/52: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370233,DI370233.1,Orthotospovirus tomatomaculae,4785,KR 1020140014374-A/293: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370229,DI370229.1,Orthotospovirus tomatomaculae,4773,KR 1020140014374-A/289: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370225,DI370225.1,Orthotospovirus tomatomaculae,4766,KR 1020140014374-A/285: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370221,DI370221.1,Orthotospovirus tomatomaculae,4768,KR 1020140014374-A/281: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370217,DI370217.1,Orthotospovirus tomatomaculae,4756,KR 1020140014374-A/277: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370093,DI370093.1,Groundnut bud necrosis virus,31,KR 1020140014374-A/69: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370089,DI370089.1,Groundnut bud necrosis virus,31,KR 1020140014374-A/65: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370085,DI370085.1,Groundnut bud necrosis virus,31,KR 1020140014374-A/61: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370081,DI370081.1,Groundnut bud necrosis virus,31,KR 1020140014374-A/57: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370077,DI370077.1,Groundnut bud necrosis virus,31,KR 1020140014374-A/53: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370234,DI370234.1,Orthotospovirus tomatomaculae,4774,KR 1020140014374-A/294: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370230,DI370230.1,Orthotospovirus tomatomaculae,4774,KR 1020140014374-A/290: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370226,DI370226.1,Orthotospovirus tomatomaculae,4827,KR 1020140014374-A/286: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370222,DI370222.1,Orthotospovirus tomatomaculae,4767,KR 1020140014374-A/282: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370218,DI370218.1,Orthotospovirus tomatomaculae,4768,KR 1020140014374-A/278: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370214,DI370214.1,Orthotospovirus tomatomaculae,8917,KR 1020140014374-A/272: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370094,DI370094.1,Capsicum chlorosis virus,31,KR 1020140014374-A/70: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370090,DI370090.1,Capsicum chlorosis virus,31,KR 1020140014374-A/66: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370086,DI370086.1,Capsicum chlorosis virus,31,KR 1020140014374-A/62: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370082,DI370082.1,Capsicum chlorosis virus,31,KR 1020140014374-A/58: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370078,DI370078.1,Capsicum chlorosis virus,31,KR 1020140014374-A/54: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+DI370215,DI370215.1,Orthotospovirus tomatomaculae,8913,KR 1020140014374-A/273: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370219,DI370219.1,Orthotospovirus tomatomaculae,4829,KR 1020140014374-A/279: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370223,DI370223.1,Orthotospovirus tomatomaculae,4767,KR 1020140014374-A/283: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370227,DI370227.1,Orthotospovirus tomatomaculae,4773,KR 1020140014374-A/287: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370231,DI370231.1,Orthotospovirus tomatomaculae,4774,KR 1020140014374-A/291: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+DI370235,DI370235.1,Orthotospovirus tomatomaculae,4763,KR 1020140014374-A/295: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047205,HW047205.1,Groundnut bud necrosis virus,500,JP 2012523850-A/436: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047204,HW047204.1,Groundnut bud necrosis virus,500,JP 2012523850-A/435: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047203,HW047203.1,Groundnut bud necrosis virus,500,JP 2012523850-A/434: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047202,HW047202.1,Groundnut bud necrosis virus,550,JP 2012523850-A/433: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047201,HW047201.1,Groundnut bud necrosis virus,550,JP 2012523850-A/432: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047200,HW047200.1,Groundnut bud necrosis virus,500,JP 2012523850-A/431: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047199,HW047199.1,Groundnut bud necrosis virus,431,JP 2012523850-A/430: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047198,HW047198.1,Groundnut bud necrosis virus,450,JP 2012523850-A/429: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047197,HW047197.1,Capsicum chlorosis virus,500,JP 2012523850-A/428: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047196,HW047196.1,Capsicum chlorosis virus,500,JP 2012523850-A/427: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047195,HW047195.1,Capsicum chlorosis virus,500,JP 2012523850-A/426: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047194,HW047194.1,Capsicum chlorosis virus,500,JP 2012523850-A/425: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047193,HW047193.1,Capsicum chlorosis virus,500,JP 2012523850-A/424: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047192,HW047192.1,Capsicum chlorosis virus,550,JP 2012523850-A/423: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047191,HW047191.1,Capsicum chlorosis virus,428,JP 2012523850-A/422: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047190,HW047190.1,Capsicum chlorosis virus,450,JP 2012523850-A/421: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047189,HW047189.1,Orthotospovirus tomatomaculae,377,JP 2012523850-A/420: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047188,HW047188.1,Orthotospovirus tomatomaculae,450,JP 2012523850-A/419: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047147,HW047147.1,Capsicum chlorosis virus,66,JP 2012523850-A/378: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW047146,HW047146.1,Capsicum chlorosis virus,56,JP 2012523850-A/377: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW047145,HW047145.1,Capsicum chlorosis virus,247,JP 2012523850-A/376: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047131,HW047131.1,Orthotospovirus tomatomaculae,2965,JP 2012523850-A/362: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047117,HW047117.1,Capsicum chlorosis virus,3477,JP 2012523850-A/348: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047116,HW047116.1,Capsicum chlorosis virus,3399,JP 2012523850-A/347: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047115,HW047115.1,Capsicum chlorosis virus,4823,JP 2012523850-A/346: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047114,HW047114.1,Capsicum chlorosis virus,8912,JP 2012523850-A/345: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047113,HW047113.1,Capsicum chlorosis virus,8912,JP 2012523850-A/344: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047112,HW047112.1,Groundnut bud necrosis virus,3057,JP 2012523850-A/343: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047111,HW047111.1,Groundnut bud necrosis virus,3057,JP 2012523850-A/342: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047110,HW047110.1,Groundnut bud necrosis virus,3057,JP 2012523850-A/341: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047109,HW047109.1,Groundnut bud necrosis virus,4815,JP 2012523850-A/340: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047108,HW047108.1,Groundnut bud necrosis virus,4801,JP 2012523850-A/339: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047107,HW047107.1,Groundnut bud necrosis virus,4801,JP 2012523850-A/338: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047106,HW047106.1,Groundnut bud necrosis virus,8911,JP 2012523850-A/337: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047105,HW047105.1,Groundnut bud necrosis virus,8911,JP 2012523850-A/336: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047104,HW047104.1,Orthotospovirus tomatomaculae,2926,JP 2012523850-A/335: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047103,HW047103.1,Orthotospovirus tomatomaculae,2926,JP 2012523850-A/334: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047102,HW047102.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/333: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047101,HW047101.1,Orthotospovirus tomatomaculae,2930,JP 2012523850-A/332: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047100,HW047100.1,Orthotospovirus tomatomaculae,2954,JP 2012523850-A/331: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047099,HW047099.1,Orthotospovirus tomatomaculae,2961,JP 2012523850-A/330: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047098,HW047098.1,Orthotospovirus tomatomaculae,2922,JP 2012523850-A/329: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047097,HW047097.1,Orthotospovirus tomatomaculae,2922,JP 2012523850-A/328: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047096,HW047096.1,Orthotospovirus tomatomaculae,2926,JP 2012523850-A/327: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047095,HW047095.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/326: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047094,HW047094.1,Orthotospovirus tomatomaculae,2934,JP 2012523850-A/325: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047093,HW047093.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/324: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047092,HW047092.1,Orthotospovirus tomatomaculae,2925,JP 2012523850-A/323: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047091,HW047091.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/322: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047090,HW047090.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/321: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047089,HW047089.1,Orthotospovirus tomatomaculae,3016,JP 2012523850-A/320: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047088,HW047088.1,Orthotospovirus tomatomaculae,3047,JP 2012523850-A/319: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047087,HW047087.1,Orthotospovirus tomatomaculae,2923,JP 2012523850-A/318: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047086,HW047086.1,Orthotospovirus tomatomaculae,2922,JP 2012523850-A/317: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047085,HW047085.1,Orthotospovirus tomatomaculae,2954,JP 2012523850-A/316: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047084,HW047084.1,Orthotospovirus tomatomaculae,3021,JP 2012523850-A/315: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047083,HW047083.1,Orthotospovirus tomatomaculae,2959,JP 2012523850-A/314: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047082,HW047082.1,Orthotospovirus tomatomaculae,2923,JP 2012523850-A/313: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047081,HW047081.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/312: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047080,HW047080.1,Orthotospovirus tomatomaculae,2920,JP 2012523850-A/311: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047079,HW047079.1,Orthotospovirus tomatomaculae,2921,JP 2012523850-A/310: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047078,HW047078.1,Orthotospovirus tomatomaculae,2921,JP 2012523850-A/309: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047077,HW047077.1,Orthotospovirus tomatomaculae,2921,JP 2012523850-A/308: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047076,HW047076.1,Orthotospovirus tomatomaculae,2926,JP 2012523850-A/307: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047075,HW047075.1,Orthotospovirus tomatomaculae,2927,JP 2012523850-A/306: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047074,HW047074.1,Orthotospovirus tomatomaculae,3006,JP 2012523850-A/305: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047073,HW047073.1,Orthotospovirus tomatomaculae,2948,JP 2012523850-A/304: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047072,HW047072.1,Orthotospovirus tomatomaculae,3364,JP 2012523850-A/303: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047071,HW047071.1,Orthotospovirus tomatomaculae,2958,JP 2012523850-A/302: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047070,HW047070.1,Orthotospovirus tomatomaculae,2955,JP 2012523850-A/301: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047069,HW047069.1,Orthotospovirus tomatomaculae,3017,JP 2012523850-A/300: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047068,HW047068.1,Orthotospovirus tomatomaculae,2991,JP 2012523850-A/299: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047067,HW047067.1,Orthotospovirus tomatomaculae,2999,JP 2012523850-A/298: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047066,HW047066.1,Orthotospovirus tomatomaculae,2916,JP 2012523850-A/297: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047065,HW047065.1,Orthotospovirus tomatomaculae,2916,JP 2012523850-A/296: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047064,HW047064.1,Orthotospovirus tomatomaculae,4763,JP 2012523850-A/295: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047063,HW047063.1,Orthotospovirus tomatomaculae,4774,JP 2012523850-A/294: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047062,HW047062.1,Orthotospovirus tomatomaculae,4785,JP 2012523850-A/293: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047061,HW047061.1,Orthotospovirus tomatomaculae,4782,JP 2012523850-A/292: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047060,HW047060.1,Orthotospovirus tomatomaculae,4774,JP 2012523850-A/291: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047059,HW047059.1,Orthotospovirus tomatomaculae,4774,JP 2012523850-A/290: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047058,HW047058.1,Orthotospovirus tomatomaculae,4773,JP 2012523850-A/289: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047057,HW047057.1,Orthotospovirus tomatomaculae,4787,JP 2012523850-A/288: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047056,HW047056.1,Orthotospovirus tomatomaculae,4773,JP 2012523850-A/287: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047055,HW047055.1,Orthotospovirus tomatomaculae,4827,JP 2012523850-A/286: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047054,HW047054.1,Orthotospovirus tomatomaculae,4766,JP 2012523850-A/285: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047053,HW047053.1,Orthotospovirus tomatomaculae,4764,JP 2012523850-A/284: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047052,HW047052.1,Orthotospovirus tomatomaculae,4767,JP 2012523850-A/283: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047051,HW047051.1,Orthotospovirus tomatomaculae,4767,JP 2012523850-A/282: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047050,HW047050.1,Orthotospovirus tomatomaculae,4768,JP 2012523850-A/281: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047049,HW047049.1,Orthotospovirus tomatomaculae,4769,JP 2012523850-A/280: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047048,HW047048.1,Orthotospovirus tomatomaculae,4829,JP 2012523850-A/279: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047047,HW047047.1,Orthotospovirus tomatomaculae,4768,JP 2012523850-A/278: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047046,HW047046.1,Orthotospovirus tomatomaculae,4756,JP 2012523850-A/277: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047045,HW047045.1,Orthotospovirus tomatomaculae,4821,JP 2012523850-A/276: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047044,HW047044.1,Orthotospovirus tomatomaculae,4821,JP 2012523850-A/275: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047043,HW047043.1,Orthotospovirus tomatomaculae,8640,JP 2012523850-A/274: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047042,HW047042.1,Orthotospovirus tomatomaculae,8913,JP 2012523850-A/273: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047041,HW047041.1,Orthotospovirus tomatomaculae,8917,JP 2012523850-A/272: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047040,HW047040.1,Orthotospovirus tomatomaculae,8897,JP 2012523850-A/271: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW047039,HW047039.1,Orthotospovirus tomatomaculae,8897,JP 2012523850-A/270: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,patent record
+HW046839,HW046839.1,Capsicum chlorosis virus,31,JP 2012523850-A/70: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046838,HW046838.1,Groundnut bud necrosis virus,31,JP 2012523850-A/69: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046837,HW046837.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/68: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046835,HW046835.1,Capsicum chlorosis virus,31,JP 2012523850-A/66: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046834,HW046834.1,Groundnut bud necrosis virus,31,JP 2012523850-A/65: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046833,HW046833.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/64: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046831,HW046831.1,Capsicum chlorosis virus,31,JP 2012523850-A/62: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046830,HW046830.1,Groundnut bud necrosis virus,31,JP 2012523850-A/61: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046829,HW046829.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/60: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046827,HW046827.1,Capsicum chlorosis virus,31,JP 2012523850-A/58: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046826,HW046826.1,Groundnut bud necrosis virus,31,JP 2012523850-A/57: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046825,HW046825.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/56: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046823,HW046823.1,Capsicum chlorosis virus,31,JP 2012523850-A/54: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046822,HW046822.1,Groundnut bud necrosis virus,31,JP 2012523850-A/53: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046821,HW046821.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/52: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046819,HW046819.1,Capsicum chlorosis virus,31,JP 2012523850-A/50: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046818,HW046818.1,Groundnut bud necrosis virus,31,JP 2012523850-A/49: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046817,HW046817.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/48: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046815,HW046815.1,Capsicum chlorosis virus,31,JP 2012523850-A/46: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046814,HW046814.1,Groundnut bud necrosis virus,31,JP 2012523850-A/45: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HW046813,HW046813.1,Orthotospovirus tomatomaculae,31,JP 2012523850-A/44: MULTIPLE VIRUS RESISTANCE IN PLANTS.,PAT,length < 200 nt
+HV507889,HV507889.1,Melon yellow spot virus,837,"JP 2011155903-A/5: Attenuated Melon yellow spot virus strain and method for preparing virus strain, and method for controlling spotted wilt in cucurbitaceous plant using virus strain.",PAT,patent record
+HV507888,HV507888.1,Melon yellow spot virus,924,"JP 2011155903-A/4: Attenuated Melon yellow spot virus strain and method for preparing virus strain, and method for controlling spotted wilt in cucurbitaceous plant using virus strain.",PAT,patent record
+HV507887,HV507887.1,Melon yellow spot virus,1407,"JP 2011155903-A/3: Attenuated Melon yellow spot virus strain and method for preparing virus strain, and method for controlling spotted wilt in cucurbitaceous plant using virus strain.",PAT,patent record
+HV507886,HV507886.1,Melon yellow spot virus,3381,"JP 2011155903-A/2: Attenuated Melon yellow spot virus strain and method for preparing virus strain, and method for controlling spotted wilt in cucurbitaceous plant using virus strain.",PAT,patent record
+HV507885,HV507885.1,Melon yellow spot virus,8610,"JP 2011155903-A/1: Attenuated Melon yellow spot virus strain and method for preparing virus strain, and method for controlling spotted wilt in cucurbitaceous plant using virus strain.",PAT,patent record
+HV191933,HV191933.1,Orthotospovirus tomatomaculae,777,JP 2007020579-A/16: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191932,HV191932.1,Orthotospovirus tomatomaculae,1401,JP 2007020579-A/15: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191929,HV191929.1,Orthotospovirus tomatomaculae,777,JP 2007020579-A/12: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191928,HV191928.1,Orthotospovirus tomatomaculae,3049,JP 2007020579-A/11: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191925,HV191925.1,Orthotospovirus tomatomaculae,2028,JP 2007020579-A/8: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191924,HV191924.1,Orthotospovirus tomatomaculae,858,JP 2007020579-A/7: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191923,HV191923.1,Orthotospovirus tomatomaculae,1709,JP 2007020579-A/6: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191922,HV191922.1,Orthotospovirus tomatomaculae,2215,JP 2007020579-A/5: TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+HV191919,HV191919.1,Orthotospovirus tomatomaculae,25,JP 2007020579-A/2: TOMATO SPOTTED WILT VIRUS.,PAT,length < 200 nt
+HI647536,HI647536.1,Capsicum chlorosis virus,550,Sequence 423 from Patent WO2010123904.,PAT,patent record
+HI647535,HI647535.1,Capsicum chlorosis virus,428,Sequence 422 from Patent WO2010123904.,PAT,patent record
+HI647534,HI647534.1,Capsicum chlorosis virus,450,Sequence 421 from Patent WO2010123904.,PAT,patent record
+HI647491,HI647491.1,Capsicum chlorosis virus,66,Sequence 378 from Patent WO2010123904.,PAT,length < 200 nt
+HI647490,HI647490.1,Capsicum chlorosis virus,56,Sequence 377 from Patent WO2010123904.,PAT,length < 200 nt
+HI647489,HI647489.1,Capsicum chlorosis virus,247,Sequence 376 from Patent WO2010123904.,PAT,patent record
+HI647461,HI647461.1,Capsicum chlorosis virus,3477,Sequence 348 from Patent WO2010123904.,PAT,patent record
+HI647460,HI647460.1,Capsicum chlorosis virus,3399,Sequence 347 from Patent WO2010123904.,PAT,patent record
+HI647459,HI647459.1,Capsicum chlorosis virus,4823,Sequence 346 from Patent WO2010123904.,PAT,patent record
+HI647458,HI647458.1,Capsicum chlorosis virus,8912,Sequence 345 from Patent WO2010123904.,PAT,patent record
+HI647457,HI647457.1,Capsicum chlorosis virus,8912,Sequence 344 from Patent WO2010123904.,PAT,patent record
+HI647456,HI647456.1,Groundnut bud necrosis virus,3057,Sequence 343 from Patent WO2010123904.,PAT,patent record
+HI647455,HI647455.1,Groundnut bud necrosis virus,3057,Sequence 342 from Patent WO2010123904.,PAT,patent record
+HI647454,HI647454.1,Groundnut bud necrosis virus,3057,Sequence 341 from Patent WO2010123904.,PAT,patent record
+HI647453,HI647453.1,Groundnut bud necrosis virus,4815,Sequence 340 from Patent WO2010123904.,PAT,patent record
+HI647452,HI647452.1,Groundnut bud necrosis virus,4801,Sequence 339 from Patent WO2010123904.,PAT,patent record
+HI647451,HI647451.1,Groundnut bud necrosis virus,4801,Sequence 338 from Patent WO2010123904.,PAT,patent record
+HI647450,HI647450.1,Groundnut bud necrosis virus,8911,Sequence 337 from Patent WO2010123904.,PAT,patent record
+HI647449,HI647449.1,Groundnut bud necrosis virus,8911,Sequence 336 from Patent WO2010123904.,PAT,patent record
+HI647549,HI647549.1,Groundnut bud necrosis virus,500,Sequence 436 from Patent WO2010123904.,PAT,patent record
+HI647548,HI647548.1,Groundnut bud necrosis virus,500,Sequence 435 from Patent WO2010123904.,PAT,patent record
+HI647547,HI647547.1,Groundnut bud necrosis virus,500,Sequence 434 from Patent WO2010123904.,PAT,patent record
+HI647546,HI647546.1,Groundnut bud necrosis virus,550,Sequence 433 from Patent WO2010123904.,PAT,patent record
+HI647545,HI647545.1,Groundnut bud necrosis virus,550,Sequence 432 from Patent WO2010123904.,PAT,patent record
+HI647544,HI647544.1,Groundnut bud necrosis virus,500,Sequence 431 from Patent WO2010123904.,PAT,patent record
+HI647543,HI647543.1,Groundnut bud necrosis virus,431,Sequence 430 from Patent WO2010123904.,PAT,patent record
+HI647542,HI647542.1,Groundnut bud necrosis virus,450,Sequence 429 from Patent WO2010123904.,PAT,patent record
+HI647541,HI647541.1,Capsicum chlorosis virus,500,Sequence 428 from Patent WO2010123904.,PAT,patent record
+HI647540,HI647540.1,Capsicum chlorosis virus,500,Sequence 427 from Patent WO2010123904.,PAT,patent record
+HI647539,HI647539.1,Capsicum chlorosis virus,500,Sequence 426 from Patent WO2010123904.,PAT,patent record
+HI647538,HI647538.1,Capsicum chlorosis virus,500,Sequence 425 from Patent WO2010123904.,PAT,patent record
+HI647537,HI647537.1,Capsicum chlorosis virus,500,Sequence 424 from Patent WO2010123904.,PAT,patent record
+HI647183,HI647183.1,Capsicum chlorosis virus,31,Sequence 70 from Patent WO2010123904.,PAT,length < 200 nt
+HI647182,HI647182.1,Groundnut bud necrosis virus,31,Sequence 69 from Patent WO2010123904.,PAT,length < 200 nt
+HI647179,HI647179.1,Capsicum chlorosis virus,31,Sequence 66 from Patent WO2010123904.,PAT,length < 200 nt
+HI647178,HI647178.1,Groundnut bud necrosis virus,31,Sequence 65 from Patent WO2010123904.,PAT,length < 200 nt
+HI647175,HI647175.1,Capsicum chlorosis virus,31,Sequence 62 from Patent WO2010123904.,PAT,length < 200 nt
+HI647174,HI647174.1,Groundnut bud necrosis virus,31,Sequence 61 from Patent WO2010123904.,PAT,length < 200 nt
+HI647171,HI647171.1,Capsicum chlorosis virus,31,Sequence 58 from Patent WO2010123904.,PAT,length < 200 nt
+HI647170,HI647170.1,Groundnut bud necrosis virus,31,Sequence 57 from Patent WO2010123904.,PAT,length < 200 nt
+HI647167,HI647167.1,Capsicum chlorosis virus,31,Sequence 54 from Patent WO2010123904.,PAT,length < 200 nt
+HI647166,HI647166.1,Groundnut bud necrosis virus,31,Sequence 53 from Patent WO2010123904.,PAT,length < 200 nt
+HI647163,HI647163.1,Capsicum chlorosis virus,31,Sequence 50 from Patent WO2010123904.,PAT,length < 200 nt
+HI647162,HI647162.1,Groundnut bud necrosis virus,31,Sequence 49 from Patent WO2010123904.,PAT,length < 200 nt
+HI647159,HI647159.1,Capsicum chlorosis virus,31,Sequence 46 from Patent WO2010123904.,PAT,length < 200 nt
+HI647158,HI647158.1,Groundnut bud necrosis virus,31,Sequence 45 from Patent WO2010123904.,PAT,length < 200 nt
+DL483431,DL483431.1,Orthotospovirus tomatomaculae,211,"DI RNAs, attenuated tomato spotted wilt viruses containing the same DI RNAs, tolerant plants inoculated with the same attenuated tomato spotted wilt viruses and protective methods of tomato spotted wilt viruses.",PAT,patent record
+DI030892,DI030892.1,Orthotospovirus tomatomaculae,20,"RECOMBINANT DNA WHICH CODING RNA OF ROSPOVIRUS, AND PLANT TRNSFORMED WITH THE GENE.",PAT,length < 200 nt
+DJ020754,DJ020754.1,Orthotospovirus tomatomaculae,777,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020753,DJ020753.1,Orthotospovirus tomatomaculae,1401,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020750,DJ020750.1,Orthotospovirus tomatomaculae,777,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020749,DJ020749.1,Orthotospovirus tomatomaculae,3049,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020746,DJ020746.1,Orthotospovirus tomatomaculae,2028,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020745,DJ020745.1,Orthotospovirus tomatomaculae,858,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020744,DJ020744.1,Orthotospovirus tomatomaculae,1709,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020743,DJ020743.1,Orthotospovirus tomatomaculae,2215,TOMATO SPOTTED WILT VIRUS.,PAT,patent record
+DJ020740,DJ020740.1,Orthotospovirus tomatomaculae,25,TOMATO SPOTTED WILT VIRUS.,PAT,length < 200 nt
+A78761,A78761.1,Impatiens necrotic spot virus,912,Sequence 22 from Patent EP0566525.,PAT,patent record
+A78760,A78760.1,Impatiens necrotic spot virus,3414,Sequence 21 from Patent EP0566525.,PAT,patent record
+A78759,A78759.1,Impatiens necrotic spot virus,4970,Sequence 20 from Patent EP0566525.,PAT,patent record
+A78758,A78758.1,Impatiens necrotic spot virus,36,Sequence 19 from Patent EP0566525.,PAT,length < 200 nt
+A78757,A78757.1,Impatiens necrotic spot virus,36,Sequence 18 from Patent EP0566525.,PAT,length < 200 nt
+A78756,A78756.1,Impatiens necrotic spot virus,3414,Sequence 17 from Patent EP0566525.,PAT,patent record
+A78755,A78755.1,Impatiens necrotic spot virus,473,Sequence 16 from Patent EP0566525.,PAT,patent record
+A78754,A78754.1,Impatiens necrotic spot virus,912,Sequence 15 from Patent EP0566525.,PAT,patent record
+A78753,A78753.1,Impatiens necrotic spot virus,4970,Sequence 14 from Patent EP0566525.,PAT,patent record
+A78752,A78752.1,Impatiens necrotic spot virus,642,Sequence 13 from Patent EP0566525.,PAT,patent record
+A78751,A78751.1,Impatiens necrotic spot virus,1350,Sequence 12 from Patent EP0566525.,PAT,patent record
+A78750,A78750.1,Impatiens necrotic spot virus,789,Sequence 11 from Patent EP0566525.,PAT,patent record
+A78749,A78749.1,Impatiens necrotic spot virus,2993,Sequence 10 from Patent EP0566525.,PAT,patent record
+A78748,A78748.1,Impatiens necrotic spot virus,3017,Sequence 9 from Patent EP0566525.,PAT,patent record
+A78747,A78747.1,Impatiens necrotic spot virus,602,Sequence 8 from Patent EP0566525.,PAT,patent record
+A78746,A78746.1,Impatiens necrotic spot virus,643,Sequence 7 from Patent EP0566525.,PAT,patent record
+A78745,A78745.1,Impatiens necrotic spot virus,36,Sequence 6 from Patent EP0566525.,PAT,length < 200 nt
+A78744,A78744.1,Impatiens necrotic spot virus,37,Sequence 5 from Patent EP0566525.,PAT,length < 200 nt
+A78743,A78743.1,Impatiens necrotic spot virus,789,Sequence 4 from Patent EP0566525.,PAT,patent record
+A78742,A78742.1,Impatiens necrotic spot virus,1350,Sequence 3 from Patent EP0566525.,PAT,patent record
+A78741,A78741.1,Impatiens necrotic spot virus,2993,Sequence 2 from Patent EP0566525.,PAT,patent record
+A78740,A78740.1,Impatiens necrotic spot virus,3017,Sequence 1 from Patent EP0566525.,PAT,patent record
+A57001,A57001.1,Tospovirus sp.,4821,Sequence 1 from Patent WO9629420.,PAT,patent record

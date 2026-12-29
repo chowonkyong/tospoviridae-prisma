@@ -1,0 +1,8 @@
+stage,n
+"Records retrieved (Tospoviridae[Organism], 2026-12-25)",10202
+Duplicate accession.version removed,0
+"Excluded, length < 200 nt",203
+"Excluded, patent record",369
+"Excluded, synthetic or vector construct",0
+"Excluded, lineage outside Tospoviridae",0
+Records included,9630
